@@ -28,7 +28,7 @@
 | ------------- | ------------- |----------------------|
 |id             | integer       | not null, primary key|
 |userId         | integer       | not null             |
-|title          | text          | varchar              |
+|title          | varchar       | not null             |
 |description    | text          |                      |
 |createdAt      | datetime      | not null             |
 |updatedAt      | datetime      | not null             |
