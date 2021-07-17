@@ -15,6 +15,7 @@
 ### Sequelize Associations
 * hasMany `Albums`
 * hasMany  `Comments`
+* hasMany `Photos`
 
 ## Photos
 | column        | data type     | details              |
@@ -44,7 +45,7 @@
 |updatedAt      | datetime      | not null             |
 
 ### Sequelize Associations
-* belongsToMany `Photo`
+* hasMany `Photo`
 * belongsTo `User`
 
 
