@@ -15,7 +15,7 @@ Slickr, a Flickr clone, is a website for users to share their adventures while d
 
 ### Tags
 * Users will be able to tag their photos 
-### Tags
+### Favorite
 * Users will be able to favorite pictures
 ### Google Maps
 * Users will be able to share the location in which the photo was taken 
