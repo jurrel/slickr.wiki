@@ -30,7 +30,7 @@
 * belongsTo `Albums`
 * hasMany `Comments`
 * belongsTo `User`
-*
+* hasMany `Tags`
 
 
 ## Albums
@@ -80,12 +80,4 @@ id            | int           | not null, primary key
 tagId         | int           | not null 
 photoId       | int           | not null
 
-## Location
 
- Column Name  |   Data Type   |    Details 
-------------- | ------------- | -------------
-id            | int           | not null, primary key
-city          | latitude      | not null 
-country       | longitude     | not null
-### Sequelize Associations
-* hasMany `Photos`
