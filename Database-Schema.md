@@ -12,6 +12,10 @@
 |createdAt      | datetime      | not null             |
 |updatedAt      | datetime      | not null             |
 
+### Sequelize Associations
+* hasMany `Albums`
+* hasMany  `Comments`
+
 ## Photos
 | column        | data type     | details              |
 | ------------- | ------------- |----------------------|
@@ -22,6 +26,12 @@
 |imageUrl       | varchar       | not null             |
 |createdAt      | datetime      | not null             |
 |updatedAt      | datetime      | not null             |
+### Sequelize Associations
+* belongsTo `Albums`
+* hasMany `Comments`
+* belongsTo `User`
+*
+
 
 ## Albums
 | column        | data type     | details              |
@@ -33,6 +43,11 @@
 |createdAt      | datetime      | not null             |
 |updatedAt      | datetime      | not null             |
 
+### Sequelize Associations
+* belongsToMany `Photo`
+* belongsTo `User`
+
+
 ## comments 
 
  Column Name  |   Data Type   |    Details 
@@ -40,7 +55,11 @@
 id            | int           | not null, primary key
 description   | varchar       | not null
 userId        | int           | not null
-postId        | int           | not null
+photoId       | int           | not null
+
+### Sequelize Associations
+* belongsTo `User`
+* belongsTo `Photo`
 
 
 ## tags
@@ -50,6 +69,8 @@ postId        | int           | not null
 id            | int           | not null, primary key
 name          | varchar       | not null, unique 
 
+### Sequelize Associations
+* belongsToMany `Photos`
 
 ## manyTags
 
@@ -57,5 +78,14 @@ name          | varchar       | not null, unique
 ------------- | ------------- | -------------
 id            | int           | not null, primary key
 tagId         | int           | not null 
-postId        | int           | not null
+photoId       | int           | not null
 
+## Location
+
+ Column Name  |   Data Type   |    Details 
+------------- | ------------- | -------------
+id            | int           | not null, primary key
+city          | latitude      | not null 
+country       | longitude     | not null
+### Sequelize Associations
+* hasMany `Photos`
