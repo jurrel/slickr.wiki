@@ -22,8 +22,8 @@
 | ------------- | ------------- |----------------------|
 |id             | integer       | not null, primary key|
 |userId         | integer       | not null             |
-|caption        | text          | varchar              |
-|albumid        | integer       | not null             |
+|caption        | text          |                      |
+|albumId        | integer       | not null             |
 |imageUrl       | varchar       | not null             |
 |createdAt      | datetime      | not null             |
 |updatedAt      | datetime      | not null             |
