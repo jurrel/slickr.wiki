@@ -31,7 +31,7 @@
 * belongsTo `Albums`
 * hasMany `Comments`
 * belongsTo `User`
-* hasMany `Tags`
+
 
 
 ## Albums
@@ -63,22 +63,5 @@ photoId       | int           | not null
 * belongsTo `Photo`
 
 
-## tags
-
- Column Name  |   Data Type   |    Details 
-------------- | ------------- | -------------
-id            | int           | not null, primary key
-name          | varchar       | not null, unique 
-
-### Sequelize Associations
-* belongsToMany `Photos`
-
-## manyTags
-
- Column Name  |   Data Type   |    Details 
-------------- | ------------- | -------------
-id            | int           | not null, primary key
-tagId         | int           | not null 
-photoId       | int           | not null
 
 
